@@ -1,0 +1,6 @@
+{
+  "name": "Todo List",
+  "description": "A clean, responsive, and persistent daily task manager featuring edit support, category tagging, progress analytics, and seamless local storage storage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

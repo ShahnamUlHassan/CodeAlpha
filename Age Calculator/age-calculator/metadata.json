@@ -1,0 +1,6 @@
+{
+  "name": "Age Calculator",
+  "description": "An elegant and precise age calculator that calculates age in years, months, and days with sleek animations and responsive input validation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
